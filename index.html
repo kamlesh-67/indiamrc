@@ -10,6 +10,8 @@
     <meta name="keywords" content="Manish Road Carriers, Goods Transport Service Rajasthan, Sardarshahar Transport Company, Truck Booking Bikaner, Kota Goods Carrier, Hanumangarh Freight Transport, Ganganagar Parcel Service, Churu Logistics, Nohar Rawatsar Transport, FTL PTL Truck Rental Rajasthan, Safe Freight Transport">
     <meta name="robots" content="index, follow">
     <meta name="author" content="Manish Road Carriers">
+    <meta name="theme-color" content="#0F172A">
+    <link rel="icon" type="image/png" href="logo.png">
 
     <!-- Open Graph / Social Media SEO -->
     <meta property="og:type" content="website">
@@ -82,11 +84,12 @@
                     colors: {
                         brand: {
                             navy: '#0F172A',
+                            logoNavy: '#0B1F3A',
                             blue: '#1E40AF',
                             brightBlue: '#2563EB',
                             lightBlue: '#EFF6FF',
-                            orange: '#F97316',
-                            orangeHover: '#EA580C',
+                            orange: '#E52B1F',
+                            orangeHover: '#C41E14',
                             amber: '#F59E0B',
                             lightBg: '#F8FAFC',
                             cardBg: '#FFFFFF',
@@ -110,6 +113,31 @@
         h1, h2, h3, h4, .font-heading {
             font-family: 'Outfit', sans-serif;
         }
+        /* Header brand name styled to match the MRC logo (bold italic, navy + red) */
+        .brand-name {
+            font-family: 'Outfit', sans-serif;
+            font-weight: 900;
+            font-style: italic;
+            letter-spacing: 0.02em;
+            transform: skewX(-6deg);
+            transform-origin: left bottom;
+        }
+        .brand-sub {
+            font-family: 'Outfit', sans-serif;
+            font-weight: 800;
+            font-style: italic;
+            letter-spacing: 0.28em;
+            transform: skewX(-6deg);
+            transform-origin: left bottom;
+        }
+        .hero-title {
+            font-family: 'Outfit', sans-serif;
+            font-weight: 900;
+            font-style: italic;
+            line-height: 1.02;
+            letter-spacing: -0.01em;
+            text-shadow: 3px 3px 0 rgba(15, 23, 42, 0.08);
+        }
         .hero-light-bg {
             background: linear-gradient(135deg, rgba(239, 246, 255, 0.94) 0%, rgba(255, 255, 255, 0.97) 100%), 
                         url('https://images.unsplash.com/photo-1601584115197-04ecc0da31d7?auto=format&fit=crop&q=80&w=1600') center/cover no-repeat;
@@ -128,7 +156,7 @@
             box-shadow: 0 12px 28px -6px rgba(37, 99, 235, 0.12);
         }
         .btn-orange-gradient {
-            background: linear-gradient(135deg, #F97316 0%, #EA580C 100%);
+            background: linear-gradient(135deg, #E52B1F 0%, #C41E14 100%);
         }
         .btn-blue-gradient {
             background: linear-gradient(135deg, #2563EB 0%, #1D4ED8 100%);
@@ -137,11 +165,28 @@
             box-shadow: 0 8px 20px -4px rgba(37, 99, 235, 0.3);
         }
         .shadow-glow-orange {
-            box-shadow: 0 8px 20px -4px rgba(249, 115, 22, 0.35);
+            box-shadow: 0 8px 20px -4px rgba(229, 43, 31, 0.35);
+        }
+        /* Anchor targets must clear the sticky header */
+        section[id], footer[id] { scroll-margin-top: 6rem; }
+        /* Visible keyboard focus everywhere */
+        a:focus-visible, button:focus-visible, summary:focus-visible {
+            outline: 3px solid #2563EB;
+            outline-offset: 2px;
+        }
+        .nav-link.is-active { color: #2563EB; box-shadow: inset 0 -2px 0 #2563EB; }
+        .sr-only-live { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+        @media (prefers-reduced-motion: reduce) {
+            html { scroll-behavior: auto !important; }
+            *, *::before, *::after {
+                animation-duration: 0.01ms !important;
+                transition-duration: 0.01ms !important;
+                transform: none !important;
+            }
         }
     </style>
 </head>
-<body class="min-h-screen flex flex-col antialiased selection:bg-brand-brightBlue selection:text-white">
+<body class="min-h-screen flex flex-col antialiased pb-16 md:pb-0 selection:bg-brand-brightBlue selection:text-white">
 
     <!-- Top Announcement Bar -->
     <div class="bg-brand-navy text-white text-xs sm:text-sm font-medium py-2 px-4 shadow-sm">
@@ -149,13 +194,13 @@
             <div class="flex items-center space-x-3">
                 <span class="flex items-center gap-1.5"><i class="fa-solid fa-truck-fast text-brand-orange"></i> <strong>Head Office:</strong> Sardarshahar Transport Area</span>
                 <span class="hidden sm:inline-block text-slate-500">|</span>
-                <span class="hidden sm:inline-block text-slate-300">Top Rated Goods Carrier in Rajasthan & North India</span>
+                <span class="hidden sm:inline-block text-slate-300">Goods Transport across Rajasthan & North India</span>
             </div>
             <div class="flex items-center space-x-3">
-                <a href="tel:7568430634" class="bg-slate-800 hover:bg-slate-700 text-slate-200 px-3 py-1 rounded-full text-xs font-semibold transition flex items-center gap-1">
-                    <i class="fa-solid fa-phone text-brand-amber"></i> HO Desk Call
+                <a href="tel:+917568430634" class="bg-slate-800 hover:bg-slate-700 text-slate-200 px-3 py-1 rounded-full text-xs font-semibold transition flex items-center gap-1">
+                    <i class="fa-solid fa-phone text-brand-amber"></i> Call Head Office
                 </a>
-                <a href="https://wa.me/917568430634" target="_blank" class="bg-emerald-600 hover:bg-emerald-500 text-white px-3 py-1 rounded-full text-xs font-semibold transition flex items-center gap-1">
+                <a href="https://wa.me/917568430634" target="_blank" rel="noopener" class="bg-emerald-700 hover:bg-emerald-600 text-white px-3 py-1 rounded-full text-xs font-semibold transition flex items-center gap-1">
                     <i class="fa-brands fa-whatsapp"></i> WhatsApp Dispatch
                 </a>
             </div>
@@ -168,25 +213,22 @@
             <div class="flex justify-between items-center h-20">
                 
                 <!-- Logo -->
-                <a href="#" class="flex items-center gap-3 group">
-                    <div class="w-12 h-12 btn-blue-gradient rounded-xl flex items-center justify-center text-2xl text-white font-black shadow-glow-blue group-hover:scale-105 transition duration-200">
-                        <i class="fa-solid fa-truck-moving"></i>
-                    </div>
-                    <div>
-                        <span class="block text-xl sm:text-2xl font-black tracking-tight text-brand-navy font-heading leading-none">MANISH</span>
-                        <span class="block text-xs font-bold tracking-widest text-brand-brightBlue uppercase">Road Carriers</span>
-                    </div>
+                <a href="#" class="flex items-center gap-3 group" aria-label="Manish Road Carriers">
+                    <img src="logo.png" alt="Manish Road Carriers logo" class="h-14 w-auto group-hover:scale-105 transition duration-200">
+                    <span class="hidden sm:flex flex-col leading-none border-l-2 border-brand-orange pl-3">
+                        <span class="brand-name text-[1.65rem] text-brand-logoNavy">MANISH</span>
+                        <span class="brand-sub mt-1 text-[0.8rem] text-brand-orange">ROAD CARRIERS</span>
+                    </span>
                 </a>
 
                 <!-- Desktop Navigation Links -->
                 <nav class="hidden md:flex items-center space-x-7 font-semibold text-slate-700 text-sm">
-                    <a href="#home" class="hover:text-brand-brightBlue transition py-1">Home</a>
-                    <a href="#about" class="hover:text-brand-brightBlue transition py-1">About Us</a>
-                    <a href="#services" class="hover:text-brand-brightBlue transition py-1">Services</a>
-                    <a href="#branches" class="hover:text-brand-brightBlue transition py-1">17 Branches</a>
-                    <a href="#routes" class="hover:text-brand-brightBlue transition py-1">Popular Routes</a>
-                    <a href="#calculator" class="hover:text-brand-brightBlue transition py-1">Rate Calculator</a>
-                    <a href="#faq" class="hover:text-brand-brightBlue transition py-1">FAQs</a>
+                    <a href="#home" class="nav-link hover:text-brand-brightBlue transition py-1">Home</a>
+                    <a href="#about" class="nav-link hover:text-brand-brightBlue transition py-1">About Us</a>
+                    <a href="#services" class="nav-link hover:text-brand-brightBlue transition py-1">Services</a>
+                    <a href="#branches" class="nav-link hover:text-brand-brightBlue transition py-1">17 Branches</a>
+                    <a href="#routes" class="nav-link hover:text-brand-brightBlue transition py-1">Popular Routes</a>
+                    <a href="#faq" class="nav-link hover:text-brand-brightBlue transition py-1">FAQs</a>
                 </nav>
 
                 <!-- Get Quote CTA Button -->
@@ -197,7 +239,7 @@
                 </div>
 
                 <!-- Mobile Navigation Toggle Button -->
-                <button id="mobileMenuBtn" class="md:hidden text-slate-700 hover:text-brand-brightBlue p-2 text-2xl focus:outline-none">
+                <button id="mobileMenuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu" class="md:hidden text-slate-700 hover:text-brand-brightBlue w-11 h-11 flex items-center justify-center text-2xl rounded-lg">
                     <i class="fa-solid fa-bars"></i>
                 </button>
             </div>
@@ -210,10 +252,9 @@
             <a href="#services" class="block py-2 text-slate-700 hover:text-brand-brightBlue font-semibold">Services</a>
             <a href="#branches" class="block py-2 text-slate-700 hover:text-brand-brightBlue font-semibold">Branches (17 Stations)</a>
             <a href="#routes" class="block py-2 text-slate-700 hover:text-brand-brightBlue font-semibold">Popular Transport Routes</a>
-            <a href="#calculator" class="block py-2 text-slate-700 hover:text-brand-brightBlue font-semibold">Freight Estimator</a>
             <a href="#faq" class="block py-2 text-slate-700 hover:text-brand-brightBlue font-semibold">FAQs</a>
             <div class="pt-2 flex flex-col gap-2">
-                <button onclick="openModal(); document.getElementById('mobileMenu').classList.add('hidden');" class="w-full btn-orange-gradient text-white font-bold py-2.5 rounded-xl text-center flex justify-center items-center gap-2 shadow-sm">
+                <button onclick="openModal(); setMenu(false);" class="w-full btn-orange-gradient text-white font-bold py-2.5 rounded-xl text-center flex justify-center items-center gap-2 shadow-sm">
                     <i class="fa-solid fa-paper-plane"></i> Get Quick Quote
                 </button>
             </div>
@@ -228,10 +269,11 @@
                 <!-- Hero Left Content (SEO Optimized) -->
                 <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
                     <div class="inline-flex items-center gap-2 bg-brand-lightBlue border border-blue-200 text-brand-brightBlue px-4 py-1.5 rounded-full text-xs sm:text-sm font-bold tracking-wide uppercase">
-                        <i class="fa-solid fa-shield-halved text-brand-orange"></i> Best Goods Transport Service in Rajasthan
+                        <i class="fa-solid fa-shield-halved text-brand-orange"></i> Goods Transport Service in Rajasthan
                     </div>
-                    <h1 class="text-3xl sm:text-5xl lg:text-6xl font-black tracking-tight leading-tight text-brand-navy font-heading">
-                        MANISH <span class="text-brand-brightBlue">ROAD CARRIERS</span>
+                    <h1 class="font-heading" aria-label="Manish Road Carriers">
+                        <span class="hero-title block text-5xl sm:text-7xl lg:text-[5.5rem] text-brand-logoNavy">MANISH</span>
+                        <span class="hero-title block text-4xl sm:text-6xl lg:text-7xl text-brand-orange">ROAD CARRIERS</span>
                     </h1>
                     <p class="text-xl sm:text-3xl font-bold text-brand-orange italic font-heading">
                         "Your Goods, Our guarantee"
@@ -253,15 +295,15 @@
                     <div class="grid grid-cols-3 gap-4 pt-6 border-t border-slate-200 max-w-lg mx-auto lg:mx-0">
                         <div>
                             <div class="text-2xl sm:text-4xl font-extrabold text-brand-brightBlue font-heading">17+</div>
-                            <div class="text-xs text-slate-500 font-semibold">Station Branches</div>
+                            <div class="text-xs text-slate-600 font-semibold">Station Branches</div>
                         </div>
                         <div>
-                            <div class="text-2xl sm:text-4xl font-extrabold text-brand-orange font-heading">100%</div>
-                            <div class="text-xs text-slate-500 font-semibold">Guaranteed Safety</div>
+                            <div class="text-2xl sm:text-4xl font-extrabold text-brand-orange font-heading">FTL+PTL</div>
+                            <div class="text-xs text-slate-600 font-semibold">Truck &amp; Parcel Loads</div>
                         </div>
                         <div>
                             <div class="text-2xl sm:text-4xl font-extrabold text-brand-navy font-heading">24/7</div>
-                            <div class="text-xs text-slate-500 font-semibold">Dispatch Support</div>
+                            <div class="text-xs text-slate-600 font-semibold">Dispatch Support</div>
                         </div>
                     </div>
                 </div>
@@ -275,36 +317,37 @@
                             </h2>
                             <span class="text-[11px] font-bold bg-emerald-50 text-emerald-700 border border-emerald-200 px-2.5 py-1 rounded-full">Quick Quote</span>
                         </div>
-                        <p class="text-xs text-slate-500 mb-6">Inquire for Full Truck Load (FTL) or Part Load parcel transport.</p>
+                        <p class="text-sm text-slate-600 mb-6">Inquire for Full Truck Load (FTL) or Part Load parcel transport.</p>
 
-                        <form id="heroQuoteForm" onsubmit="handleQuoteSubmit(event)" class="space-y-4">
+                        <form id="heroQuoteForm" novalidate onsubmit="handleQuoteSubmit(event)" class="space-y-4">
                             <div>
-                                <label class="block text-xs font-bold uppercase text-slate-700 mb-1">Pickup Location / Source</label>
+                                <label for="fromLocation" class="block text-xs font-bold uppercase text-slate-700 mb-1">Pickup Location / Source</label>
                                 <div class="relative">
                                     <i class="fa-solid fa-location-dot absolute left-3.5 top-3.5 text-slate-400"></i>
-                                    <input type="text" id="fromLocation" required placeholder="e.g. Sardarshahar, Kota, Bikaner" class="w-full pl-10 pr-3 py-2.5 text-sm rounded-xl bg-slate-50 border border-slate-300 text-slate-800 placeholder-slate-400 focus:ring-2 focus:ring-brand-brightBlue focus:bg-white outline-none transition">
+                                    <input type="text" id="fromLocation" list="stations" autocomplete="off" required placeholder="e.g. Sardarshahar, Kota, Bikaner" class="w-full pl-10 pr-3 py-2.5 text-sm rounded-xl bg-slate-50 border border-slate-300 text-slate-800 placeholder-slate-500 focus:ring-2 focus:ring-brand-brightBlue focus:bg-white outline-none transition">
                                 </div>
                             </div>
                             <div>
-                                <label class="block text-xs font-bold uppercase text-slate-700 mb-1">Destination City</label>
+                                <label for="toLocation" class="block text-xs font-bold uppercase text-slate-700 mb-1">Destination City</label>
                                 <div class="relative">
                                     <i class="fa-solid fa-location-crosshairs absolute left-3.5 top-3.5 text-slate-400"></i>
-                                    <input type="text" id="toLocation" required placeholder="e.g. Jaipur, Hanumangarh, Ganganagar" class="w-full pl-10 pr-3 py-2.5 text-sm rounded-xl bg-slate-50 border border-slate-300 text-slate-800 placeholder-slate-400 focus:ring-2 focus:ring-brand-brightBlue focus:bg-white outline-none transition">
+                                    <input type="text" id="toLocation" list="stations" autocomplete="off" required placeholder="e.g. Jaipur, Hanumangarh, Ganganagar" class="w-full pl-10 pr-3 py-2.5 text-sm rounded-xl bg-slate-50 border border-slate-300 text-slate-800 placeholder-slate-500 focus:ring-2 focus:ring-brand-brightBlue focus:bg-white outline-none transition">
                                 </div>
                             </div>
                             <div class="grid grid-cols-2 gap-3">
                                 <div>
-                                    <label class="block text-xs font-bold uppercase text-slate-700 mb-1">Goods Weight / Type</label>
-                                    <input type="text" id="goodsWeight" placeholder="e.g. 10 Tons / Parcels" class="w-full px-3 py-2.5 text-sm rounded-xl bg-slate-50 border border-slate-300 text-slate-800 placeholder-slate-400 focus:ring-2 focus:ring-brand-brightBlue focus:bg-white outline-none transition">
+                                    <label for="goodsWeight" class="block text-xs font-bold uppercase text-slate-700 mb-1">Goods Weight / Type</label>
+                                    <input type="text" id="goodsWeight" placeholder="e.g. 10 Tons / Parcels" class="w-full px-3 py-2.5 text-sm rounded-xl bg-slate-50 border border-slate-300 text-slate-800 placeholder-slate-500 focus:ring-2 focus:ring-brand-brightBlue focus:bg-white outline-none transition">
                                 </div>
                                 <div>
-                                    <label class="block text-xs font-bold uppercase text-slate-700 mb-1">Mobile No.</label>
-                                    <input type="tel" id="userPhone" required placeholder="10-digit number" pattern="[0-9]{10}" class="w-full px-3 py-2.5 text-sm rounded-xl bg-slate-50 border border-slate-300 text-slate-800 placeholder-slate-400 focus:ring-2 focus:ring-brand-brightBlue focus:bg-white outline-none transition">
+                                    <label for="userPhone" class="block text-xs font-bold uppercase text-slate-700 mb-1">Mobile No.</label>
+                                    <input type="tel" id="userPhone" required placeholder="10-digit number" pattern="[0-9]{10}" inputmode="numeric" maxlength="10" autocomplete="tel-national" title="Enter a 10-digit mobile number" class="w-full px-3 py-2.5 text-sm rounded-xl bg-slate-50 border border-slate-300 text-slate-800 placeholder-slate-500 focus:ring-2 focus:ring-brand-brightBlue focus:bg-white outline-none transition">
                                 </div>
                             </div>
                             <button type="submit" class="w-full btn-blue-gradient text-white font-bold py-3.5 rounded-xl shadow-glow-blue transition flex items-center justify-center gap-2">
                                 <i class="fa-solid fa-paper-plane"></i> Request Rate via WhatsApp
                             </button>
+                            <p id="heroFormStatus" role="status" class="text-xs text-slate-600 min-h-[1rem] text-center"></p>
                         </form>
                     </div>
                 </div>
@@ -327,46 +370,46 @@
 
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
                 <!-- Feature 1 -->
-                <div class="p-6 rounded-2xl light-card light-card-hover">
+                <div class="p-6 rounded-2xl light-card">
                     <div class="w-14 h-14 rounded-xl btn-blue-gradient text-white flex items-center justify-center text-2xl mb-5 shadow-glow-blue">
                         <i class="fa-solid fa-shield-heart"></i>
                     </div>
                     <h3 class="text-lg font-bold text-brand-navy mb-2 font-heading">Safe Freight Guarantee</h3>
-                    <p class="text-slate-600 text-xs leading-relaxed">
+                    <p class="text-slate-600 text-sm leading-relaxed">
                         True to our promise, <em>"Your Goods, Our guarantee"</em>. Safe loading, padded transport, and intact delivery for every shipment.
                     </p>
                 </div>
 
                 <!-- Feature 2 -->
-                <div class="p-6 rounded-2xl light-card light-card-hover">
+                <div class="p-6 rounded-2xl light-card">
                     <div class="w-14 h-14 rounded-xl bg-brand-lightBlue text-brand-brightBlue flex items-center justify-center text-2xl mb-5 border border-blue-100">
                         <i class="fa-solid fa-network-wired"></i>
                     </div>
                     <h3 class="text-lg font-bold text-brand-navy mb-2 font-heading">17 Station Branches</h3>
-                    <p class="text-slate-600 text-xs leading-relaxed">
+                    <p class="text-slate-600 text-sm leading-relaxed">
                         Branch stations in Pallu, Taranagar, Churu, Shri Dungargarh, Lunkaransar, Arjansar, Nohar, Rawatsar, Bikaner, Rajgarh, Ratangarh, Suratgarh, Kota, Hanumangarh, Sangariya & Ganganagar.
                     </p>
                 </div>
 
                 <!-- Feature 3 -->
-                <div class="p-6 rounded-2xl light-card light-card-hover">
+                <div class="p-6 rounded-2xl light-card">
                     <div class="w-14 h-14 rounded-xl btn-orange-gradient text-white flex items-center justify-center text-2xl mb-5 shadow-glow-orange">
                         <i class="fa-solid fa-clock-rotate-left"></i>
                     </div>
                     <h3 class="text-lg font-bold text-brand-navy mb-2 font-heading">Punctual Transit</h3>
-                    <p class="text-slate-600 text-xs leading-relaxed">
+                    <p class="text-slate-600 text-sm leading-relaxed">
                         Express daily dispatches connecting North Rajasthan to Kota, Jaipur, and neighboring commercial states without delay.
                     </p>
                 </div>
 
                 <!-- Feature 4 -->
-                <div class="p-6 rounded-2xl light-card light-card-hover">
+                <div class="p-6 rounded-2xl light-card">
                     <div class="w-14 h-14 rounded-xl bg-emerald-50 text-emerald-600 flex items-center justify-center text-2xl mb-5 border border-emerald-100">
                         <i class="fa-solid fa-headset"></i>
                     </div>
                     <h3 class="text-lg font-bold text-brand-navy mb-2 font-heading">Direct One-Tap Contact</h3>
-                    <p class="text-slate-600 text-xs leading-relaxed">
-                        Instant direct phone call & WhatsApp buttons for all 17 station managers with privacy-shielded phone display.
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        One-tap phone call and WhatsApp buttons for every one of our station desks, so you can reach the right branch directly.
                     </p>
                 </div>
             </div>
@@ -388,7 +431,7 @@
                     <div>
                         <div class="text-brand-brightBlue text-4xl mb-4"><i class="fa-solid fa-truck-moving"></i></div>
                         <h3 class="text-xl font-bold text-brand-navy mb-3 font-heading">Full Truck Load (FTL) Booking</h3>
-                        <p class="text-slate-600 text-xs leading-relaxed mb-6">
+                        <p class="text-slate-600 text-sm leading-relaxed mb-6">
                             Dedicated truck supply for large industrial, agricultural, and commercial consignments across Rajasthan, Kota, Bikaner & Punjab borders.
                         </p>
                         <ul class="space-y-2 text-xs font-semibold text-slate-700 mb-6">
@@ -407,7 +450,7 @@
                     <div>
                         <div class="text-brand-orange text-4xl mb-4"><i class="fa-solid fa-boxes-stacked"></i></div>
                         <h3 class="text-xl font-bold text-brand-navy mb-3 font-heading">Part Load (PTL) / Parcel Freight</h3>
-                        <p class="text-slate-600 text-xs leading-relaxed mb-6">
+                        <p class="text-slate-600 text-sm leading-relaxed mb-6">
                             Cost-effective parcel transport for smaller cargo loads between Sardarshahar, Churu, Nohar, Rawatsar, Bikaner, Kota & Ganganagar.
                         </p>
                         <ul class="space-y-2 text-xs font-semibold text-slate-700 mb-6">
@@ -426,7 +469,7 @@
                     <div>
                         <div class="text-brand-navy text-4xl mb-4"><i class="fa-solid fa-warehouse"></i></div>
                         <h3 class="text-xl font-bold text-brand-navy mb-3 font-heading">Warehousing & Godown Storage</h3>
-                        <p class="text-slate-600 text-xs leading-relaxed mb-6">
+                        <p class="text-slate-600 text-sm leading-relaxed mb-6">
                             Spacious godown facilities at our key station hubs for temporary goods storage prior to final regional dispatch.
                         </p>
                         <ul class="space-y-2 text-xs font-semibold text-slate-700 mb-6">
@@ -459,9 +502,9 @@
                     <div>
                         <div class="text-xs font-bold text-brand-brightBlue uppercase">Daily Express Route</div>
                         <h3 class="text-base font-bold text-brand-navy mt-1">Sardarshahar <i class="fa-solid fa-arrow-right text-brand-orange mx-1 text-xs"></i> Jaipur / Kota</h3>
-                        <p class="text-xs text-slate-500 mt-1">Heavy Goods, Parcels & Industrial Cargo</p>
+                        <p class="text-xs text-slate-600 mt-1">Heavy Goods, Parcels & Industrial Cargo</p>
                     </div>
-                    <button onclick="openModal()" class="w-8 h-8 rounded-full bg-brand-lightBlue text-brand-brightBlue flex items-center justify-center hover:bg-brand-brightBlue hover:text-white transition">
+                    <button onclick="openModal()" aria-label="Get a quote for this route" class="w-11 h-11 shrink-0 rounded-full bg-brand-lightBlue text-brand-brightBlue flex items-center justify-center hover:bg-brand-brightBlue hover:text-white transition">
                         <i class="fa-solid fa-chevron-right text-xs"></i>
                     </button>
                 </div>
@@ -471,9 +514,9 @@
                     <div>
                         <div class="text-xs font-bold text-brand-brightBlue uppercase">Freight Corridor</div>
                         <h3 class="text-base font-bold text-brand-navy mt-1">Bikaner <i class="fa-solid fa-arrow-right text-brand-orange mx-1 text-xs"></i> Kota / Hadoti Region</h3>
-                        <p class="text-xs text-slate-500 mt-1">Commercial & Agricultural Goods</p>
+                        <p class="text-xs text-slate-600 mt-1">Commercial & Agricultural Goods</p>
                     </div>
-                    <button onclick="openModal()" class="w-8 h-8 rounded-full bg-brand-lightBlue text-brand-brightBlue flex items-center justify-center hover:bg-brand-brightBlue hover:text-white transition">
+                    <button onclick="openModal()" aria-label="Get a quote for this route" class="w-11 h-11 shrink-0 rounded-full bg-brand-lightBlue text-brand-brightBlue flex items-center justify-center hover:bg-brand-brightBlue hover:text-white transition">
                         <i class="fa-solid fa-chevron-right text-xs"></i>
                     </button>
                 </div>
@@ -483,9 +526,9 @@
                     <div>
                         <div class="text-xs font-bold text-brand-brightBlue uppercase">Daily Station Express</div>
                         <h3 class="text-base font-bold text-brand-navy mt-1">Hanumangarh <i class="fa-solid fa-arrow-right text-brand-orange mx-1 text-xs"></i> Ganganagar</h3>
-                        <p class="text-xs text-slate-500 mt-1">Full Truck Load & Parcel Freight</p>
+                        <p class="text-xs text-slate-600 mt-1">Full Truck Load & Parcel Freight</p>
                     </div>
-                    <button onclick="openModal()" class="w-8 h-8 rounded-full bg-brand-lightBlue text-brand-brightBlue flex items-center justify-center hover:bg-brand-brightBlue hover:text-white transition">
+                    <button onclick="openModal()" aria-label="Get a quote for this route" class="w-11 h-11 shrink-0 rounded-full bg-brand-lightBlue text-brand-brightBlue flex items-center justify-center hover:bg-brand-brightBlue hover:text-white transition">
                         <i class="fa-solid fa-chevron-right text-xs"></i>
                     </button>
                 </div>
@@ -495,9 +538,9 @@
                     <div>
                         <div class="text-xs font-bold text-brand-brightBlue uppercase">Regional Network</div>
                         <h3 class="text-base font-bold text-brand-navy mt-1">Nohar / Rawatsar <i class="fa-solid fa-arrow-right text-brand-orange mx-1 text-xs"></i> Sardarshahar</h3>
-                        <p class="text-xs text-slate-500 mt-1">Daily Local Station Dispatches</p>
+                        <p class="text-xs text-slate-600 mt-1">Daily Local Station Dispatches</p>
                     </div>
-                    <button onclick="openModal()" class="w-8 h-8 rounded-full bg-brand-lightBlue text-brand-brightBlue flex items-center justify-center hover:bg-brand-brightBlue hover:text-white transition">
+                    <button onclick="openModal()" aria-label="Get a quote for this route" class="w-11 h-11 shrink-0 rounded-full bg-brand-lightBlue text-brand-brightBlue flex items-center justify-center hover:bg-brand-brightBlue hover:text-white transition">
                         <i class="fa-solid fa-chevron-right text-xs"></i>
                     </button>
                 </div>
@@ -507,9 +550,9 @@
                     <div>
                         <div class="text-xs font-bold text-brand-brightBlue uppercase">Cargo Belt</div>
                         <h3 class="text-base font-bold text-brand-navy mt-1">Churu / Ratangarh <i class="fa-solid fa-arrow-right text-brand-orange mx-1 text-xs"></i> Suratgarh</h3>
-                        <p class="text-xs text-slate-500 mt-1">Direct Station Delivery</p>
+                        <p class="text-xs text-slate-600 mt-1">Direct Station Delivery</p>
                     </div>
-                    <button onclick="openModal()" class="w-8 h-8 rounded-full bg-brand-lightBlue text-brand-brightBlue flex items-center justify-center hover:bg-brand-brightBlue hover:text-white transition">
+                    <button onclick="openModal()" aria-label="Get a quote for this route" class="w-11 h-11 shrink-0 rounded-full bg-brand-lightBlue text-brand-brightBlue flex items-center justify-center hover:bg-brand-brightBlue hover:text-white transition">
                         <i class="fa-solid fa-chevron-right text-xs"></i>
                     </button>
                 </div>
@@ -519,9 +562,9 @@
                     <div>
                         <div class="text-xs font-bold text-brand-brightBlue uppercase">Inter-District Link</div>
                         <h3 class="text-base font-bold text-brand-navy mt-1">Shri Dungargarh <i class="fa-solid fa-arrow-right text-brand-orange mx-1 text-xs"></i> Lunkaransar</h3>
-                        <p class="text-xs text-slate-500 mt-1">Fast Goods Carrier Services</p>
+                        <p class="text-xs text-slate-600 mt-1">Fast Goods Carrier Services</p>
                     </div>
-                    <button onclick="openModal()" class="w-8 h-8 rounded-full bg-brand-lightBlue text-brand-brightBlue flex items-center justify-center hover:bg-brand-brightBlue hover:text-white transition">
+                    <button onclick="openModal()" aria-label="Get a quote for this route" class="w-11 h-11 shrink-0 rounded-full bg-brand-lightBlue text-brand-brightBlue flex items-center justify-center hover:bg-brand-brightBlue hover:text-white transition">
                         <i class="fa-solid fa-chevron-right text-xs"></i>
                     </button>
                 </div>
@@ -536,25 +579,26 @@
                 <div>
                     <span class="text-brand-brightBlue font-bold text-xs tracking-widest uppercase"><i class="fa-solid fa-map-location-dot"></i> Network Stations</span>
                     <h2 class="text-3xl font-black text-brand-navy sm:text-4xl mt-1 font-heading">Find Manish Road Carriers Branch</h2>
-                    <p class="text-slate-500 text-xs mt-1">Direct contact buttons for all 17 regional station desks. Phone numbers remain privacy-protected.</p>
+                    <p class="text-slate-500 text-xs mt-1">Direct contact buttons for all 17 regional station desks.</p>
                 </div>
                 <!-- Search Input -->
                 <div class="w-full md:w-80">
                     <div class="relative">
                         <i class="fa-solid fa-magnifying-glass absolute left-3.5 top-3.5 text-slate-400"></i>
-                        <input type="text" id="branchSearch" onkeyup="filterBranches()" placeholder="Search station (e.g. Kota, Churu)..." class="w-full pl-10 pr-4 py-2.5 rounded-xl bg-white border border-slate-300 text-slate-800 placeholder-slate-400 focus:ring-2 focus:ring-brand-brightBlue focus:bg-white outline-none text-sm transition shadow-xs">
+                        <input type="search" id="branchSearch" aria-label="Search branch stations" oninput="filterBranches()" placeholder="Search station (e.g. Kota, Churu)..." class="w-full pl-10 pr-4 py-2.5 rounded-xl bg-white border border-slate-300 text-slate-800 placeholder-slate-500 focus:ring-2 focus:ring-brand-brightBlue focus:bg-white outline-none text-sm transition shadow-xs">
                     </div>
                 </div>
             </div>
 
             <!-- Filter Buttons -->
             <div class="flex flex-wrap gap-2 mb-8">
-                <button onclick="setBranchFilter('all')" id="btn-all" class="branch-filter-btn px-4 py-1.5 rounded-full text-xs font-bold bg-brand-brightBlue text-white shadow-xs">All 17 Branches</button>
-                <button onclick="setBranchFilter('head')" id="btn-head" class="branch-filter-btn px-4 py-1.5 rounded-full text-xs font-bold bg-white text-slate-700 hover:bg-slate-100 border border-slate-200">Head Office (Sardarshahar)</button>
-                <button onclick="setBranchFilter('major')" id="btn-major" class="branch-filter-btn px-4 py-1.5 rounded-full text-xs font-bold bg-white text-slate-700 hover:bg-slate-100 border border-slate-200">Major City Hubs</button>
+                <button onclick="setBranchFilter('all')" id="btn-all" class="branch-filter-btn px-4 py-2.5 rounded-full text-xs font-bold bg-brand-brightBlue text-white shadow-xs">All 17 Branches</button>
+                <button onclick="setBranchFilter('head')" id="btn-head" class="branch-filter-btn px-4 py-2.5 rounded-full text-xs font-bold bg-white text-slate-700 hover:bg-slate-100 border border-slate-200">Head Office (Sardarshahar)</button>
+                <button onclick="setBranchFilter('major')" id="btn-major" class="branch-filter-btn px-4 py-2.5 rounded-full text-xs font-bold bg-white text-slate-700 hover:bg-slate-100 border border-slate-200">Major City Hubs</button>
             </div>
 
             <!-- Branch Grid -->
+            <p id="branchCount" class="sr-only-live" role="status" aria-live="polite"></p>
             <div id="branchGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
                 <!-- Branches dynamically populated via JS -->
             </div>
@@ -562,79 +606,13 @@
             <div id="noBranchFound" class="hidden text-center py-12 bg-white rounded-2xl border border-dashed border-slate-300">
                 <i class="fa-solid fa-city text-4xl text-slate-400 mb-3"></i>
                 <p class="text-slate-700 font-semibold">No branch matching your search was found.</p>
-                <p class="text-xs text-slate-500 mt-1">Try searching another location or call our Head Office directly.</p>
-            </div>
-        </div>
-    </section>
-
-    <!-- Interactive Freight Estimator -->
-    <section id="calculator" class="py-16 bg-white border-b border-brand-border">
-        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center mb-10">
-                <span class="text-brand-brightBlue font-bold text-xs tracking-widest uppercase"><i class="fa-solid fa-calculator"></i> Transport Rate Estimator</span>
-                <h2 class="text-3xl sm:text-4xl font-black text-brand-navy mt-1 font-heading">Freight Rate Calculator</h2>
-                <p class="text-slate-500 text-xs mt-2">Instant online rate calculation for major Rajasthan transport routes.</p>
-            </div>
-
-            <div class="light-card rounded-2xl p-6 sm:p-8 border border-slate-200 shadow-xl">
-                <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 mb-6">
-                    <div>
-                        <label class="block text-xs font-bold uppercase text-slate-700 mb-2">From (Source Station)</label>
-                        <select id="calcFrom" class="w-full bg-slate-50 border border-slate-300 rounded-xl p-3 text-sm text-slate-800 focus:ring-2 focus:ring-brand-brightBlue focus:bg-white outline-none">
-                            <option value="Sardarshahar">Sardarshahar (Head Office)</option>
-                            <option value="Kota">Kota Hub</option>
-                            <option value="Bikaner">Bikaner</option>
-                            <option value="Churu">Churu</option>
-                            <option value="Ganganagar">Ganganagar</option>
-                            <option value="Hanumangarh">Hanumangarh</option>
-                            <option value="Rawatsar">Rawatsar</option>
-                            <option value="Nohar">Nohar</option>
-                        </select>
-                    </div>
-
-                    <div>
-                        <label class="block text-xs font-bold uppercase text-slate-700 mb-2">To (Destination)</label>
-                        <select id="calcTo" class="w-full bg-slate-50 border border-slate-300 rounded-xl p-3 text-sm text-slate-800 focus:ring-2 focus:ring-brand-brightBlue focus:bg-white outline-none">
-                            <option value="Kota">Kota</option>
-                            <option value="Sardarshahar">Sardarshahar</option>
-                            <option value="Bikaner">Bikaner</option>
-                            <option value="Ganganagar">Ganganagar</option>
-                            <option value="Jaipur">Jaipur</option>
-                            <option value="Nohar">Nohar</option>
-                            <option value="Suratgarh">Suratgarh</option>
-                        </select>
-                    </div>
-
-                    <div>
-                        <label class="block text-xs font-bold uppercase text-slate-700 mb-2">Weight (Quintals)</label>
-                        <input type="number" id="calcWeight" min="1" placeholder="Weight in Quintals" value="10" class="w-full bg-slate-50 border border-slate-300 rounded-xl p-3 text-sm text-slate-800 focus:ring-2 focus:ring-brand-brightBlue focus:bg-white outline-none">
-                    </div>
-                </div>
-
-                <div class="text-center pt-2">
-                    <button onclick="calculateFreight()" class="btn-blue-gradient text-white font-extrabold px-8 py-3.5 rounded-xl shadow-glow-blue transition flex items-center justify-center gap-2 mx-auto">
-                        <i class="fa-solid fa-calculator"></i> Estimate Freight Rate
-                    </button>
-                </div>
-
-                <!-- Result Display -->
-                <div id="calcResult" class="hidden mt-8 p-6 bg-blue-50/70 rounded-xl border border-blue-200 text-center">
-                    <div class="text-xs uppercase text-slate-600 font-bold mb-1">Estimated Rate Range</div>
-                    <div id="calcPrice" class="text-3xl sm:text-4xl font-black text-brand-navy font-heading">₹0.00</div>
-                    <p class="text-xs text-slate-500 mt-2">*Note: Approximate estimation. Final rate depends on truck size, parcel volume & exact drop point.</p>
-                    
-                    <div class="mt-4 flex justify-center">
-                        <a id="calcWhatsappLink" href="#" target="_blank" class="bg-emerald-600 hover:bg-emerald-500 text-white px-5 py-2.5 rounded-xl text-xs font-bold flex items-center gap-2 transition shadow-sm">
-                            <i class="fa-brands fa-whatsapp"></i> Confirm Booking on WhatsApp
-                        </a>
-                    </div>
-                </div>
+                <p class="text-xs text-slate-600 mt-1">Try searching another location or call our Head Office directly.</p>
             </div>
         </div>
     </section>
 
     <!-- SEO FAQ Accordion Section -->
-    <section id="faq" class="py-16 bg-slate-50 border-b border-brand-border">
+    <section id="faq" class="py-16 bg-white border-b border-brand-border">
         <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center mb-12">
                 <span class="text-brand-brightBlue font-bold text-xs tracking-widest uppercase"><i class="fa-solid fa-circle-question"></i> Help & FAQs</span>
@@ -645,9 +623,9 @@
             <div class="space-y-4">
                 <!-- FAQ 1 -->
                 <div class="light-card rounded-2xl p-5 border border-slate-200">
-                    <button onclick="toggleFaq(1)" class="w-full flex justify-between items-center text-left font-bold text-brand-navy text-base sm:text-lg focus:outline-none">
+                    <button onclick="toggleFaq(1)" aria-expanded="false" aria-controls="faq-ans-1" class="w-full flex justify-between items-center text-left font-bold text-brand-navy text-base sm:text-lg rounded-lg min-h-[44px]">
                         <span>How do I book a truck or parcel with Manish Road Carriers?</span>
-                        <i id="faq-icon-1" class="fa-solid fa-chevron-down text-brand-brightBlue transition transform"></i>
+                        <i id="faq-icon-1" aria-hidden="true" class="fa-solid fa-chevron-down text-brand-brightBlue transition transform"></i>
                     </button>
                     <div id="faq-ans-1" class="hidden mt-3 text-xs sm:text-sm text-slate-600 leading-relaxed border-t border-slate-100 pt-3">
                         You can book directly using our <strong>Instant Freight Enquiry Form</strong> on this webpage, clicking the <strong>"Call"</strong> or <strong>"WhatsApp"</strong> buttons on any of our 17 station branch cards, or visiting our Head Office at Sardarshahar.
@@ -656,9 +634,9 @@
 
                 <!-- FAQ 2 -->
                 <div class="light-card rounded-2xl p-5 border border-slate-200">
-                    <button onclick="toggleFaq(2)" class="w-full flex justify-between items-center text-left font-bold text-brand-navy text-base sm:text-lg focus:outline-none">
+                    <button onclick="toggleFaq(2)" aria-expanded="false" aria-controls="faq-ans-2" class="w-full flex justify-between items-center text-left font-bold text-brand-navy text-base sm:text-lg rounded-lg min-h-[44px]">
                         <span>Which areas and cities in Rajasthan are covered?</span>
-                        <i id="faq-icon-2" class="fa-solid fa-chevron-down text-brand-brightBlue transition transform"></i>
+                        <i id="faq-icon-2" aria-hidden="true" class="fa-solid fa-chevron-down text-brand-brightBlue transition transform"></i>
                     </button>
                     <div id="faq-ans-2" class="hidden mt-3 text-xs sm:text-sm text-slate-600 leading-relaxed border-t border-slate-100 pt-3">
                         We have 17 dedicated branch stations located in: <strong>Sardarshahar (Head Office), Pallu, Taranagar, Churu, Shri Dungargarh, Lunkaransar, Arjansar, Nohar, Rawatsar, Bikaner, Rajgarh, Ratangarh, Suratgarh, Kota (2 Desks), Hanumangarh, Sangariya, and Ganganagar</strong>.
@@ -667,9 +645,9 @@
 
                 <!-- FAQ 3 -->
                 <div class="light-card rounded-2xl p-5 border border-slate-200">
-                    <button onclick="toggleFaq(3)" class="w-full flex justify-between items-center text-left font-bold text-brand-navy text-base sm:text-lg focus:outline-none">
+                    <button onclick="toggleFaq(3)" aria-expanded="false" aria-controls="faq-ans-3" class="w-full flex justify-between items-center text-left font-bold text-brand-navy text-base sm:text-lg rounded-lg min-h-[44px]">
                         <span>What types of goods can be transported?</span>
-                        <i id="faq-icon-3" class="fa-solid fa-chevron-down text-brand-brightBlue transition transform"></i>
+                        <i id="faq-icon-3" aria-hidden="true" class="fa-solid fa-chevron-down text-brand-brightBlue transition transform"></i>
                     </button>
                     <div id="faq-ans-3" class="hidden mt-3 text-xs sm:text-sm text-slate-600 leading-relaxed border-t border-slate-100 pt-3">
                         We transport commercial goods, industrial equipment, agricultural produce, hardware, general merchant parcels, and full truckloads (FTL) with utmost safety under our guarantee tag: <em>"Your Goods, Our guarantee"</em>.
@@ -678,9 +656,9 @@
 
                 <!-- FAQ 4 -->
                 <div class="light-card rounded-2xl p-5 border border-slate-200">
-                    <button onclick="toggleFaq(4)" class="w-full flex justify-between items-center text-left font-bold text-brand-navy text-base sm:text-lg focus:outline-none">
+                    <button onclick="toggleFaq(4)" aria-expanded="false" aria-controls="faq-ans-4" class="w-full flex justify-between items-center text-left font-bold text-brand-navy text-base sm:text-lg rounded-lg min-h-[44px]">
                         <span>Are part-load (parcel) transport services available?</span>
-                        <i id="faq-icon-4" class="fa-solid fa-chevron-down text-brand-brightBlue transition transform"></i>
+                        <i id="faq-icon-4" aria-hidden="true" class="fa-solid fa-chevron-down text-brand-brightBlue transition transform"></i>
                     </button>
                     <div id="faq-ans-4" class="hidden mt-3 text-xs sm:text-sm text-slate-600 leading-relaxed border-t border-slate-100 pt-3">
                         Yes, we offer both Full Truck Load (FTL) and Part Truck Load (PTL) / Parcel transport, allowing you to pay only for the exact cargo weight or space occupied.
@@ -698,23 +676,20 @@
                 <!-- Col 1: About SEO -->
                 <div class="space-y-4">
                     <div class="flex items-center gap-3">
-                        <div class="w-10 h-10 btn-blue-gradient text-white rounded-xl flex items-center justify-center text-xl font-black shadow-sm">
-                            <i class="fa-solid fa-truck"></i>
-                        </div>
-                        <span class="text-xl font-black text-white font-heading">MANISH ROAD CARRIERS</span>
+                        <div class="bg-white rounded-lg px-2 py-1"><img src="logo.png" alt="Manish Road Carriers logo" class="h-12 w-auto"></div>
                     </div>
                     <p class="text-xs text-slate-400 leading-relaxed">
-                        Top-rated goods transport & truck booking logistics provider in Rajasthan. Headquartered in Sardarshahar with 17 branch stations.
+                        Goods transport & truck booking logistics provider in Rajasthan. Headquartered in Sardarshahar with 17 branch stations.
                     </p>
                     <div class="flex items-center space-x-3 pt-2">
-                        <a href="tel:7568430634" class="w-9 h-9 rounded-xl bg-slate-800 hover:bg-brand-orange text-white flex items-center justify-center transition"><i class="fa-solid fa-phone text-xs"></i></a>
-                        <a href="https://wa.me/917568430634" target="_blank" class="w-9 h-9 rounded-xl bg-slate-800 hover:bg-emerald-600 text-white flex items-center justify-center transition"><i class="fa-brands fa-whatsapp text-xs"></i></a>
+                        <a href="tel:+917568430634" aria-label="Call Head Office" class="w-11 h-11 rounded-xl bg-slate-800 hover:bg-brand-orange text-white flex items-center justify-center transition"><i class="fa-solid fa-phone text-xs"></i></a>
+                        <a href="https://wa.me/917568430634" target="_blank" rel="noopener" aria-label="WhatsApp Head Office" class="w-11 h-11 rounded-xl bg-slate-800 hover:bg-emerald-700 text-white flex items-center justify-center transition"><i class="fa-brands fa-whatsapp text-xs"></i></a>
                     </div>
                 </div>
 
                 <!-- Col 2: Head Office -->
                 <div>
-                    <h4 class="text-white font-bold text-sm mb-4 border-b border-slate-800 pb-2 uppercase tracking-wider font-heading">Head Office</h4>
+                    <h3 class="text-white font-bold text-sm mb-4 border-b border-slate-800 pb-2 uppercase tracking-wider font-heading">Head Office</h3>
                     <ul class="space-y-3 text-xs text-slate-300">
                         <li class="flex items-start gap-2.5">
                             <i class="fa-solid fa-location-dot text-brand-orange mt-0.5"></i>
@@ -733,7 +708,7 @@
 
                 <!-- Col 3: Key Hubs -->
                 <div>
-                    <h4 class="text-white font-bold text-sm mb-4 border-b border-slate-800 pb-2 uppercase tracking-wider font-heading">Key Branch Stations</h4>
+                    <h3 class="text-white font-bold text-sm mb-4 border-b border-slate-800 pb-2 uppercase tracking-wider font-heading">Key Branch Stations</h3>
                     <ul class="grid grid-cols-2 gap-2 text-xs text-slate-400">
                         <li><a href="#branches" class="hover:text-white">Sardarshahar</a></li>
                         <li><a href="#branches" class="hover:text-white">Kota (2 Desks)</a></li>
@@ -748,19 +723,19 @@
 
                 <!-- Col 4: Quick Action -->
                 <div>
-                    <h4 class="text-white font-bold text-sm mb-4 border-b border-slate-800 pb-2 uppercase tracking-wider font-heading">Direct Connect</h4>
+                    <h3 class="text-white font-bold text-sm mb-4 border-b border-slate-800 pb-2 uppercase tracking-wider font-heading">Direct Connect</h3>
                     <p class="text-xs text-slate-400 mb-4">Connect with our main dispatch office directly for immediate truck bookings.</p>
-                    <a href="tel:7568430634" class="w-full bg-slate-800 hover:bg-slate-700 text-slate-200 font-bold py-2.5 px-3 rounded-xl text-xs flex items-center justify-center gap-2 transition mb-2">
+                    <a href="tel:+917568430634" class="w-full bg-slate-800 hover:bg-slate-700 text-slate-200 font-bold py-2.5 px-3 rounded-xl text-xs flex items-center justify-center gap-2 transition mb-2">
                         <i class="fa-solid fa-phone text-brand-amber"></i> Call Head Office Desk
                     </a>
-                    <a href="https://wa.me/917568430634?text=Hello%20Manish%20Road%20Carriers,%20I%20have%20a%20transport%20inquiry" target="_blank" class="w-full bg-emerald-600 hover:bg-emerald-500 text-white font-bold py-2.5 px-3 rounded-xl text-xs flex items-center justify-center gap-2 transition">
+                    <a href="https://wa.me/917568430634?text=Hello%20Manish%20Road%20Carriers,%20I%20have%20a%20transport%20inquiry" target="_blank" rel="noopener" class="w-full bg-emerald-700 hover:bg-emerald-600 text-white font-bold py-2.5 px-3 rounded-xl text-xs flex items-center justify-center gap-2 transition">
                         <i class="fa-brands fa-whatsapp"></i> WhatsApp Dispatch Desk
                     </a>
                 </div>
 
             </div>
 
-            <div class="border-t border-slate-800 pt-6 flex flex-col sm:flex-row justify-between items-center text-xs text-slate-500 gap-3">
+            <div class="border-t border-slate-800 pt-6 flex flex-col sm:flex-row justify-between items-center text-xs text-slate-400 gap-3">
                 <p>&copy; <span id="year"></span> MANISH ROAD CARRIERS. All Rights Reserved.</p>
                 <p class="text-slate-400 italic">"Your Goods, Our guarantee"</p>
             </div>
@@ -768,19 +743,32 @@
     </footer>
 
     <!-- Floating Action Buttons -->
-    <div class="fixed bottom-4 right-4 z-40 flex flex-col gap-3">
-        <a href="https://wa.me/917568430634" target="_blank" class="w-12 h-12 rounded-2xl bg-emerald-500 text-white shadow-lg flex items-center justify-center text-2xl hover:scale-110 transition duration-200">
+    <div class="fixed bottom-4 right-4 z-40 hidden md:flex flex-col gap-3">
+        <a href="https://wa.me/917568430634" target="_blank" rel="noopener" aria-label="Chat on WhatsApp" class="w-12 h-12 rounded-2xl bg-emerald-500 text-white shadow-lg flex items-center justify-center text-2xl hover:scale-110 transition duration-200">
             <i class="fa-brands fa-whatsapp"></i>
         </a>
-        <a href="tel:7568430634" class="w-12 h-12 rounded-2xl btn-orange-gradient text-white shadow-glow-orange flex items-center justify-center text-xl hover:scale-110 transition duration-200">
+        <a href="tel:+917568430634" aria-label="Call Head Office" class="w-12 h-12 rounded-2xl btn-orange-gradient text-white shadow-glow-orange flex items-center justify-center text-xl hover:scale-110 transition duration-200">
             <i class="fa-solid fa-phone"></i>
         </a>
     </div>
 
+    <!-- Mobile sticky action bar -->
+    <div class="fixed bottom-0 inset-x-0 z-40 md:hidden grid grid-cols-3 bg-white border-t border-brand-border shadow-[0_-4px_16px_rgba(15,23,42,0.08)]">
+        <a href="tel:+917568430634" class="flex flex-col items-center justify-center gap-0.5 min-h-[56px] text-xs font-bold text-brand-navy">
+            <i class="fa-solid fa-phone text-brand-orange" aria-hidden="true"></i> Call
+        </a>
+        <a href="https://wa.me/917568430634" target="_blank" rel="noopener" class="flex flex-col items-center justify-center gap-0.5 min-h-[56px] text-xs font-bold text-emerald-800">
+            <i class="fa-brands fa-whatsapp text-lg" aria-hidden="true"></i> WhatsApp
+        </a>
+        <button onclick="openModal()" class="flex flex-col items-center justify-center gap-0.5 min-h-[56px] text-xs font-bold text-white bg-brand-orangeHover">
+            <i class="fa-solid fa-paper-plane" aria-hidden="true"></i> Get Quote
+        </button>
+    </div>
+
     <!-- Get Quote Modal -->
-    <div id="quoteModal" class="fixed inset-0 bg-slate-900/60 backdrop-blur-xs z-50 hidden flex items-center justify-center p-4">
+    <div id="quoteModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" class="fixed inset-0 bg-slate-900/60 backdrop-blur-xs z-50 hidden flex items-center justify-center p-4">
         <div class="bg-white rounded-2xl max-w-lg w-full p-6 sm:p-8 shadow-2xl relative border border-slate-200">
-            <button onclick="closeModal()" class="absolute top-4 right-4 text-slate-400 hover:text-slate-700 text-xl focus:outline-none">
+            <button onclick="closeModal()" aria-label="Close quote form" class="absolute top-2 right-2 w-11 h-11 flex items-center justify-center text-slate-500 hover:text-slate-800 text-xl rounded-lg">
                 <i class="fa-solid fa-xmark"></i>
             </button>
             
@@ -789,36 +777,45 @@
                     <i class="fa-solid fa-truck-ramp-box"></i>
                 </div>
                 <div>
-                    <h3 class="text-xl font-bold text-brand-navy font-heading">Get Transport Rate Quote</h3>
+                    <h3 id="modalTitle" class="text-xl font-bold text-brand-navy font-heading">Get Transport Rate Quote</h3>
                     <p class="text-xs text-slate-500">MANISH ROAD CARRIERS Dispatch</p>
                 </div>
             </div>
 
-            <form onsubmit="handleModalQuoteSubmit(event)" class="space-y-4 mt-4">
+            <form novalidate onsubmit="handleModalQuoteSubmit(event)" class="space-y-4 mt-4">
                 <div>
-                    <label class="block text-xs font-bold uppercase text-slate-700 mb-1">Pickup Point (From)</label>
-                    <input type="text" id="modalFrom" required placeholder="e.g. Sardarshahar, Kota, Bikaner" class="w-full px-3 py-2.5 text-sm rounded-xl bg-slate-50 border border-slate-300 text-slate-800 focus:ring-2 focus:ring-brand-brightBlue outline-none">
+                    <label for="modalFrom" class="block text-xs font-bold uppercase text-slate-700 mb-1">Pickup Point (From)</label>
+                    <input type="text" id="modalFrom" list="stations" autocomplete="off" required placeholder="e.g. Sardarshahar, Kota, Bikaner" class="w-full px-3 py-2.5 text-sm rounded-xl bg-slate-50 border border-slate-300 text-slate-800 focus:ring-2 focus:ring-brand-brightBlue outline-none">
                 </div>
                 <div>
-                    <label class="block text-xs font-bold uppercase text-slate-700 mb-1">Destination Point (To)</label>
-                    <input type="text" id="modalTo" required placeholder="e.g. Jaipur, Hanumangarh, Ganganagar" class="w-full px-3 py-2.5 text-sm rounded-xl bg-slate-50 border border-slate-300 text-slate-800 focus:ring-2 focus:ring-brand-brightBlue outline-none">
+                    <label for="modalTo" class="block text-xs font-bold uppercase text-slate-700 mb-1">Destination Point (To)</label>
+                    <input type="text" id="modalTo" list="stations" autocomplete="off" required placeholder="e.g. Jaipur, Hanumangarh, Ganganagar" class="w-full px-3 py-2.5 text-sm rounded-xl bg-slate-50 border border-slate-300 text-slate-800 focus:ring-2 focus:ring-brand-brightBlue outline-none">
                 </div>
                 <div class="grid grid-cols-2 gap-3">
                     <div>
-                        <label class="block text-xs font-bold uppercase text-slate-700 mb-1">Load Details</label>
+                        <label for="modalWeight" class="block text-xs font-bold uppercase text-slate-700 mb-1">Load Details</label>
                         <input type="text" id="modalWeight" placeholder="e.g. 15 Quintals / Truck Load" class="w-full px-3 py-2.5 text-sm rounded-xl bg-slate-50 border border-slate-300 text-slate-800 focus:ring-2 focus:ring-brand-brightBlue outline-none">
                     </div>
                     <div>
-                        <label class="block text-xs font-bold uppercase text-slate-700 mb-1">Your Mobile</label>
-                        <input type="tel" id="modalPhone" required placeholder="10-digit Mobile" pattern="[0-9]{10}" class="w-full px-3 py-2.5 text-sm rounded-xl bg-slate-50 border border-slate-300 text-slate-800 focus:ring-2 focus:ring-brand-brightBlue outline-none">
+                        <label for="modalPhone" class="block text-xs font-bold uppercase text-slate-700 mb-1">Your Mobile</label>
+                        <input type="tel" id="modalPhone" required placeholder="10-digit Mobile" pattern="[0-9]{10}" inputmode="numeric" maxlength="10" autocomplete="tel-national" title="Enter a 10-digit mobile number" class="w-full px-3 py-2.5 text-sm rounded-xl bg-slate-50 border border-slate-300 text-slate-800 focus:ring-2 focus:ring-brand-brightBlue outline-none">
                     </div>
                 </div>
                 <button type="submit" class="w-full btn-orange-gradient text-white font-bold py-3.5 rounded-xl shadow-glow-orange transition flex items-center justify-center gap-2">
                     <i class="fa-brands fa-whatsapp"></i> Send Booking Inquiry on WhatsApp
                 </button>
+                <p id="modalFormStatus" role="status" class="text-xs text-slate-600 min-h-[1rem] text-center"></p>
             </form>
         </div>
     </div>
+
+    <datalist id="stations">
+        <option value="Sardarshahar"><option value="Pallu"><option value="Taranagar"><option value="Churu">
+        <option value="Shri Dungargarh"><option value="Lunkaransar"><option value="Arjansar"><option value="Nohar">
+        <option value="Rawatsar"><option value="Bikaner"><option value="Rajgarh"><option value="Ratangarh">
+        <option value="Suratgarh"><option value="Kota"><option value="Hanumangarh"><option value="Sangariya">
+        <option value="Ganganagar"><option value="Jaipur">
+    </datalist>
 
     <!-- JavaScript Logic -->
     <script>
@@ -827,30 +824,50 @@
         // Mobile Menu Toggle
         const mobileMenuBtn = document.getElementById('mobileMenuBtn');
         const mobileMenu = document.getElementById('mobileMenu');
-        mobileMenuBtn.addEventListener('click', () => {
-            mobileMenu.classList.toggle('hidden');
-        });
+        function setMenu(open) {
+            mobileMenu.classList.toggle('hidden', !open);
+            mobileMenuBtn.setAttribute('aria-expanded', String(open));
+            mobileMenuBtn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+        }
+        mobileMenuBtn.addEventListener('click', () => setMenu(mobileMenu.classList.contains('hidden')));
+        mobileMenu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => setMenu(false)));
 
-        // Modal Controls
+        // Modal Controls (focus moves in, Tab is trapped, Esc closes, focus returns to opener)
+        const quoteModal = document.getElementById('quoteModal');
+        let modalOpener = null;
         function openModal() {
-            document.getElementById('quoteModal').classList.remove('hidden');
+            modalOpener = document.activeElement;
+            quoteModal.classList.remove('hidden');
+            document.body.classList.add('overflow-hidden');
+            setTimeout(() => document.getElementById('modalFrom').focus(), 0);
         }
         function closeModal() {
-            document.getElementById('quoteModal').classList.add('hidden');
+            quoteModal.classList.add('hidden');
+            document.body.classList.remove('overflow-hidden');
+            if (modalOpener && modalOpener.focus) modalOpener.focus();
         }
+        quoteModal.addEventListener('click', e => { if (e.target === quoteModal) closeModal(); });
+        document.addEventListener('keydown', e => {
+            if (quoteModal.classList.contains('hidden')) return;
+            if (e.key === 'Escape') { closeModal(); return; }
+            if (e.key === 'Tab') {
+                const f = [...quoteModal.querySelectorAll('button, input, a[href]')].filter(el => !el.disabled && el.offsetParent !== null);
+                if (!f.length) return;
+                const first = f[0], last = f[f.length - 1];
+                if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+                else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+            }
+        });
 
         // FAQ Toggle Logic
         function toggleFaq(id) {
             const ans = document.getElementById(`faq-ans-${id}`);
             const icon = document.getElementById(`faq-icon-${id}`);
-            
-            if (ans.classList.contains('hidden')) {
-                ans.classList.remove('hidden');
-                icon.classList.add('rotate-180');
-            } else {
-                ans.classList.add('hidden');
-                icon.classList.remove('rotate-180');
-            }
+            const btn = ans.parentElement.querySelector('button');
+            const opening = ans.classList.contains('hidden');
+            ans.classList.toggle('hidden', !opening);
+            icon.classList.toggle('rotate-180', opening);
+            btn.setAttribute('aria-expanded', String(opening));
         }
 
         // 17 Complete Branch List (Contact numbers kept hidden from plain text UI display)
@@ -881,6 +898,7 @@
             const container = document.getElementById('branchGrid');
             const noFound = document.getElementById('noBranchFound');
             container.innerHTML = '';
+            document.getElementById('branchCount').textContent = branches.length + (branches.length === 1 ? ' branch found' : ' branches found');
 
             if (branches.length === 0) {
                 noFound.classList.remove('hidden');
@@ -900,13 +918,13 @@
                 let actionButtonsHTML = branch.contacts.map((num, idx) => `
                     <div class="flex items-center justify-between gap-2 mt-2 pt-2 border-t border-slate-200">
                         <span class="text-xs font-semibold text-slate-500 flex items-center gap-1">
-                            <i class="fa-solid fa-headset text-brand-brightBlue"></i> ${branch.contacts.length > 1 ? 'Desk ' + (idx + 1) : 'Station Manager'}
+                            <i class="fa-solid fa-headset text-brand-brightBlue"></i> ${branch.contacts.length > 1 ? 'Desk ' + (idx + 1) : 'Branch Desk'}
                         </span>
-                        <div class="flex gap-2">
-                            <a href="tel:${num}" class="px-3 py-1.5 rounded-lg bg-brand-brightBlue hover:bg-brand-blue text-white text-xs font-bold transition flex items-center gap-1 shadow-xs" title="Direct Phone Call">
+                        <div class="flex flex-wrap justify-end gap-2">
+                            <a href="tel:+91${num}" class="px-3 py-2.5 min-h-[44px] rounded-lg bg-brand-brightBlue hover:bg-brand-blue text-white text-xs font-bold transition flex items-center gap-1 shadow-xs" title="Direct Phone Call">
                                 <i class="fa-solid fa-phone text-[10px]"></i> Call Now
                             </a>
-                            <a href="https://wa.me/91${num}?text=Hello%20Manish%20Road%20Carriers%20${encodeURIComponent(branch.name)}%20branch" target="_blank" class="px-3 py-1.5 rounded-lg bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-bold transition flex items-center gap-1 shadow-xs" title="Direct WhatsApp Chat">
+                            <a href="https://wa.me/91${num}?text=Hello%20Manish%20Road%20Carriers%20${encodeURIComponent(branch.name)}%20branch" target="_blank" rel="noopener" class="px-3 py-2.5 min-h-[44px] rounded-lg bg-emerald-700 hover:bg-emerald-600 text-white text-xs font-bold transition flex items-center gap-1 shadow-xs" title="Direct WhatsApp Chat">
                                 <i class="fa-brands fa-whatsapp text-[11px]"></i> WhatsApp
                             </a>
                         </div>
@@ -920,8 +938,8 @@
                                 <i class="fa-solid fa-location-dot ${branch.isHead ? 'text-brand-orange' : 'text-brand-brightBlue'}"></i> ${branch.name}
                             </h3>
                             ${branch.isHead 
-                                ? '<span class="text-[10px] font-black uppercase px-2 py-0.5 rounded-full bg-brand-orange text-white shadow-xs">Head Office</span>' 
-                                : '<span class="text-[10px] font-bold text-slate-400 uppercase">Station</span>'
+                                ? '<span class="text-xs font-black uppercase px-2 py-0.5 rounded-full bg-brand-orange text-white shadow-xs">Head Office</span>' 
+                                : '<span class="text-xs font-bold text-slate-600 uppercase">Station</span>'
                             }
                         </div>
                         <p class="text-xs text-slate-500 mb-2">
@@ -955,82 +973,106 @@
             currentFilter = filterType;
             
             document.querySelectorAll('.branch-filter-btn').forEach(btn => {
-                btn.className = 'branch-filter-btn px-4 py-1.5 rounded-full text-xs font-bold bg-white text-slate-700 hover:bg-slate-100 border border-slate-200';
+                btn.className = 'branch-filter-btn px-4 py-2.5 rounded-full text-xs font-bold bg-white text-slate-700 hover:bg-slate-100 border border-slate-200';
             });
 
             const activeBtn = document.getElementById(`btn-${filterType}`);
             if (activeBtn) {
-                activeBtn.className = 'branch-filter-btn px-4 py-1.5 rounded-full text-xs font-bold bg-brand-brightBlue text-white shadow-xs';
+                activeBtn.className = 'branch-filter-btn px-4 py-2.5 rounded-full text-xs font-bold bg-brand-brightBlue text-white shadow-xs';
             }
 
             filterBranches();
         }
 
-        // Freight Rate Estimator
-        function calculateFreight() {
-            const from = document.getElementById('calcFrom').value;
-            const to = document.getElementById('calcTo').value;
-            const weight = parseFloat(document.getElementById('calcWeight').value) || 10;
-
-            if (from === to) {
-                alert('Source and destination cannot be the same city.');
+        // Inline validation + WhatsApp hand-off
+        function fieldError(inp, msg) {
+            let err = inp.parentElement.querySelector('.field-error');
+            if (!msg) {
+                if (err) err.remove();
+                inp.removeAttribute('aria-invalid');
+                inp.removeAttribute('aria-describedby');
                 return;
             }
-
-            let baseRatePerQuintal = 180;
-            if ((from === 'Kota' || to === 'Kota')) baseRatePerQuintal = 320;
-            if ((from === 'Sardarshahar' && to === 'Bikaner') || (from === 'Bikaner' && to === 'Sardarshahar')) baseRatePerQuintal = 150;
-
-            const estimatedCost = Math.round(weight * baseRatePerQuintal);
-            const minEst = Math.round(estimatedCost * 0.9);
-            const maxEst = Math.round(estimatedCost * 1.15);
-
-            const resultDiv = document.getElementById('calcResult');
-            const priceDiv = document.getElementById('calcPrice');
-            const waLink = document.getElementById('calcWhatsappLink');
-
-            priceDiv.textContent = `₹${minEst.toLocaleString('en-IN')} - ₹${maxEst.toLocaleString('en-IN')}`;
-            
-            const msg = `Hello Manish Road Carriers, I need a freight quote for transport from ${from} to ${to} for approx ${weight} quintals. Estimated rate shown: Rs.${minEst}-${maxEst}. Please confirm.`;
-            waLink.href = `https://wa.me/917568430634?text=${encodeURIComponent(msg)}`;
-
-            resultDiv.classList.remove('hidden');
+            if (!err) {
+                err = document.createElement('p');
+                err.className = 'field-error text-xs font-semibold text-red-700 mt-1';
+                err.id = inp.id + 'Err';
+                inp.parentElement.appendChild(err);
+            }
+            err.textContent = msg;
+            inp.setAttribute('aria-invalid', 'true');
+            inp.setAttribute('aria-describedby', err.id);
         }
+        document.addEventListener('input', e => {
+            if (e.target.getAttribute && e.target.getAttribute('aria-invalid')) fieldError(e.target, '');
+        });
+        function validateInquiry(form) {
+            let firstBad = null;
+            form.querySelectorAll('input[required]').forEach(inp => {
+                const v = inp.value.trim();
+                let msg = '';
+                if (!v) msg = 'This field is required.';
+                else if (inp.type === 'tel' && !/^[0-9]{10}$/.test(v)) msg = 'Enter a valid 10-digit mobile number.';
+                fieldError(inp, msg);
+                if (msg && !firstBad) firstBad = inp;
+            });
+            if (firstBad) firstBad.focus();
+            return !firstBad;
+        }
+        function sendToWhatsApp(form, statusId, lines, afterOpen) {
+            const btn = form.querySelector('button[type="submit"]');
+            const status = document.getElementById(statusId);
+            const url = 'https://wa.me/917568430634?text=' + encodeURIComponent(lines.join('\n'));
+            btn.disabled = true;
+            btn.classList.add('opacity-70');
+            status.textContent = 'Opening WhatsApp with your details…';
+            window.open(url, '_blank', 'noopener');
+            setTimeout(() => {
+                btn.disabled = false;
+                btn.classList.remove('opacity-70');
+                status.textContent = 'If WhatsApp did not open, please call +91 7568430634.';
+                if (afterOpen) afterOpen();
+            }, 2000);
+        }
+        const val = id => document.getElementById(id).value.trim();
 
-        // Quick Booking Handlers
         function handleQuoteSubmit(e) {
             e.preventDefault();
-            const from = document.getElementById('fromLocation').value;
-            const to = document.getElementById('toLocation').value;
-            const weight = document.getElementById('goodsWeight').value;
-            const phone = document.getElementById('userPhone').value;
-
-            const message = `*MANISH ROAD CARRIERS - FREIGHT BOOKING INQUIRY*%0A%0A` +
-                            `*From:* ${from}%0A` +
-                            `*To:* ${to}%0A` +
-                            `*Goods/Weight:* ${weight}%0A` +
-                            `*Customer Phone:* ${phone}%0A%0A` +
-                            `Please confirm truck availability & rate quote.`;
-
-            window.open(`https://wa.me/917568430634?text=${message}`, '_blank');
+            if (!validateInquiry(e.target)) return;
+            sendToWhatsApp(e.target, 'heroFormStatus', [
+                '*MANISH ROAD CARRIERS - FREIGHT BOOKING INQUIRY*', '',
+                `*From:* ${val('fromLocation')}`,
+                `*To:* ${val('toLocation')}`,
+                `*Goods/Weight:* ${val('goodsWeight') || 'Not specified'}`,
+                `*Customer Phone:* ${val('userPhone')}`, '',
+                'Please confirm truck availability & rate quote.'
+            ]);
         }
 
         function handleModalQuoteSubmit(e) {
             e.preventDefault();
-            const from = document.getElementById('modalFrom').value;
-            const to = document.getElementById('modalTo').value;
-            const weight = document.getElementById('modalWeight').value;
-            const phone = document.getElementById('modalPhone').value;
+            if (!validateInquiry(e.target)) return;
+            sendToWhatsApp(e.target, 'modalFormStatus', [
+                '*MANISH ROAD CARRIERS - RATE QUOTE REQUEST*', '',
+                `*From:* ${val('modalFrom')}`,
+                `*To:* ${val('modalTo')}`,
+                `*Weight/Details:* ${val('modalWeight') || 'Not specified'}`,
+                `*Mobile:* ${val('modalPhone')}`, '',
+                'Please provide freight rate details.'
+            ], closeModal);
+        }
 
-            const message = `*MANISH ROAD CARRIERS - RATE QUOTE REQUEST*%0A%0A` +
-                            `*From:* ${from}%0A` +
-                            `*To:* ${to}%0A` +
-                            `*Weight/Details:* ${weight}%0A` +
-                            `*Mobile:* ${phone}%0A%0A` +
-                            `Please provide freight rate details.`;
-
-            window.open(`https://wa.me/917568430634?text=${message}`, '_blank');
-            closeModal();
+        // Highlight the nav link of the section in view
+        const navLinks = [...document.querySelectorAll('.nav-link')];
+        if ('IntersectionObserver' in window) {
+            const io = new IntersectionObserver(entries => {
+                entries.forEach(en => {
+                    if (en.isIntersecting) {
+                        navLinks.forEach(l => l.classList.toggle('is-active', l.getAttribute('href') === '#' + en.target.id));
+                    }
+                });
+            }, { rootMargin: '-40% 0px -55% 0px' });
+            navLinks.forEach(l => { const t = document.querySelector(l.getAttribute('href')); if (t) io.observe(t); });
         }
 
         window.onload = function() {
